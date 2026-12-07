@@ -21,7 +21,6 @@ Since March 2025 I have worked at Al-Arefi Medical Services & Hospital Supplies 
 
 ### Right now
 
-- Preparing for **CCNA 200-301** (Cisco Networking Basics, March 2026)
 - Practising in **Cisco Packet Tracer** and **GNS3**, and in an isolated **Sophos XG** test environment on **VMware**
 - Working towards a Master's degree in network security
 
