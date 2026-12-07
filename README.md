@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://ri-alarefi.github.io/">
-    <img src="./banner.svg" alt="Riad Al-Arefi — IT systems, network operations and business systems" width="100%">
+    <img src="./banner.svg" alt="Riad Al-Arefi — Cybersecurity | Networks Security, and business systems" width="100%">
   </a>
 </p>
 
